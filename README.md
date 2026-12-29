@@ -1,4 +1,4 @@
-# Hi, I'm Bogdan Antonovich
+# Hi, I'm Bogdan
 
 I build Go APIs, browser extensions, and Android apps. Two of my projects tackle the same question from different angles. How do you translate what someone is reading or hearing without interrupting them?
 
